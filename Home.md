@@ -10,3 +10,4 @@ This short tutorial will instruct you about all of the wonders of Discord-Quick-
 - To get a meme, a joke, or some news from a subreddit of your choice, simply put the name of the subreddit after the command. For example: `!meme dankmemes` (without the `r/`). `!meme` will always pull media, such as images, gifs, and videos. `!joke` will always get pure text. `!news` will always get a link to the post. 
 - To get a link to the last posted reddit post, type `!source`.
 
+For subscribing a channel to a subreddit and general admin use, see [here](https://github.com/chand1012/Discord-Quick-Meme/wiki/Admins).
