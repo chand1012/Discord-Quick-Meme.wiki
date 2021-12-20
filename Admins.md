@@ -1,6 +1,8 @@
 This is the page with all the information for server admins and owners.
 
-## Memebot Admin Role
+# Memebot Admin Role
+
+**ATTENTION: READ THIS BEFORE CONTINUING**
 
 Before you can execute **any** admin-only commands, you must add a role called `Memebot Admin` to your server. This role doesn't have to do anything, just have the name. **Only** give the role to users who should be allowed to change the bot's per server settings, i.e. moderators, people you trust, and yourself. For more information on how to add a role to your Discord server, see [here](https://support.discord.com/hc/en-us/articles/206029707-How-do-I-set-up-Permissions-).
 
